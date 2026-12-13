@@ -15,4 +15,4 @@ Luma does not collect, store, transmit or share any personal information.
   you uninstall Luma.
 - It makes no network connections of its own, and contains no analytics, advertising or tracking.
 
-Questions: [Support page](https://kostasvl.github.io/luma-hdr-site/support)
+Questions: see [Support](https://kostasvl.github.io/luma-hdr-site/support)
