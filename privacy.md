@@ -1,10 +1,4 @@
----
-title: Luma - HDR Photo Viewer - Privacy Policy
----
-
-# Luma - HDR Photo Viewer
-
-## Privacy policy
+# Privacy policy
 
 *Last updated: 13 December 2026*
 
@@ -15,4 +9,4 @@ Luma does not collect, store, transmit or share any personal information.
   you uninstall Luma.
 - It makes no network connections of its own, and contains no analytics, advertising or tracking.
 
-Questions: see [Support](https://kostasvl.github.io/luma-hdr-site/support)
+Questions: see [Support](https://kostasvl.github.io/luma-hdr-site/support).
