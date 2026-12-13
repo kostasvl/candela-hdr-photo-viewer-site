@@ -1,5 +1,5 @@
 ---
-title: Luma - HDR Photo Viewer - privacy policy
+title: Luma - HDR Photo Viewer - Privacy Policy
 ---
 
 # Luma - HDR Photo Viewer
