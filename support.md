@@ -1,3 +1,3 @@
 # Support
 
-Please use [Github Issues](https://github.com/kostasvl/candela-hdr-photo-viewer-site/issues). A free Github account is required.
+Please use [GitHub Issues](https://github.com/kostasvl/candela-hdr-photo-viewer-site/issues). A free GitHub account is required.
