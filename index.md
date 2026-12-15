@@ -1,6 +1,6 @@
-# Luma - HDR Photo Viewer
+# Candela - HDR Photo Viewer
 
-Public website related to the 'Luma - HDR Photo Viewer' app.
+Public website related to the 'Candela - HDR Photo Viewer' app.
 
 Description, screenshots, and Microsoft Store link to follow.
 
